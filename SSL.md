@@ -128,3 +128,7 @@ k45jPBbWxVPvIURHpJv6kqY7C2GPhQ...
 ```
 
 Guarde esses arquivos em um lugar seguro e nunca compartilhe a chave privada (`thiago.key`) publicamente.
+
+
+chmod 644 /etc/apache2/ssl/thiago.crt
+chmod 644 /etc/apache2/ssl/thiago.key
